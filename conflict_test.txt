@@ -1,1 +1,1 @@
-QA Training Repository - Updated by Person 1
+QA Training Repository - Updated after resolving conflict
